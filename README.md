@@ -5,7 +5,6 @@ Software & Systems Engineer. IT professional since 1996. Founder of SUN CODE .de
 ## Contact
 
 - Email: luciano@mail2engineer.com
-- Phone: +1 781 570 3180
 - LinkedIn: https://www.linkedin.com/in/luciano-dias-suncode
 - Website: https://www.digitalprojects.dev
 - Portfolio: https://github.com/lucianodias-eng-suncode/suncode-portfolio
