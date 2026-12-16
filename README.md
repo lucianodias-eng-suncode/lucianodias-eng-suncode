@@ -1,11 +1,10 @@
 # Luciano Dias
 
-Software & Systems Engineer. IT professional since 1996. Founder of SUN CODE .dev Solutions. Based in Dublin.
+Software & Systems Engineer. IT professional since 1996. Founder of SUN CODE .dev Solutions. Based in São Paulo - Brazil.
 
 ## Contact
 
 - Email: contact@digitalprojects.dev
-- Phone: +1 (781) 570-3180
 - LinkedIn: https://www.linkedin.com/in/luciano-dias-suncode
 - Website: https://www.digitalprojects.dev
 - Portfolio: https://github.com/lucianodias-eng-suncode/suncode-portfolio
@@ -26,7 +25,7 @@ Leadership, Team Management, Project Management, Java, JavaScript, Python, AWS, 
 
 ## Applied AI
 
-Claude, ChatGPT, Gemini and multi-model platforms in production, marketing, finance and security contexts. Internal training and knowledge transfer for teams.
+Hands-on use of Claude, ChatGPT, Gemini and multi-model platforms in day-to-day work, including site production. Internal training and knowledge transfer for teams.
 
 ## Languages
 
