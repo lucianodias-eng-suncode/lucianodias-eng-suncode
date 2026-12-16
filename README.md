@@ -17,7 +17,7 @@ Software and systems engineering, automation, IT audit and compliance, data cent
 
 - Automation and systems for the pharmaceutical and packaging industries, commerce and food service.
 - IT support and maintenance in industry and commerce, in Brazil and abroad.
-- Lived and worked in 5 countries.
+- Lived and worked in 4 countries outside Brazil.
 
 ## Skills
 
