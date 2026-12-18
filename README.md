@@ -1,16 +1,8 @@
-# Luciano Dias
-
-**Software & Systems Engineer | Multi-AI Orchestration, MCP, Cloud & DevSecOps**
-
-IT professional since 1996. Founder of SUN CODE .dev Solutions. Based in São Paulo - Brazil.
-
-Global experience: lived and worked in 4 countries outside Brazil. Fluent in English and French. Available for remote and international roles.
+IT professional since 1996. Lived and worked in 4 countries outside Brazil. Fluent in English and French.
 
 ## Contact
 
 - Email: contact@digitalprojects.dev
-- LinkedIn: https://www.linkedin.com/in/luciano-dias-suncode
-- Website: https://www.digitalprojects.dev
 - Portfolio: https://github.com/lucianodias-eng-suncode/suncode-portfolio
 
 ## Multi-AI Orchestration and MCP
