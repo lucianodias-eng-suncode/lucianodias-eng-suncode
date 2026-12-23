@@ -1,6 +1,10 @@
 **Full-Stack Software & Systems Engineer** | Java, JavaScript, Python, AWS | Multi-AI Orchestration, MCP, Cloud & DevSecOps
 
-IT professional since 1996. Lived and worked in 5 countries. Fluent in English, Portuguese and French.
+IT professional since 1996. Lived and worked in 5 countries. Native Portuguese speaker, fluent in English, with professional working proficiency in French.
+
+## Current work
+
+Full-Stack Software Engineer at SUN CODE .dev Solutions (self-employed, São Paulo, Brazil). I build websites and digital menus with QR codes for restaurants and small businesses in São Paulo, using Cloudflare Pages.
 
 ## Contact
 
@@ -55,7 +59,7 @@ Hands-on use of multi-model platforms in day-to-day work, including site product
 
 ## Languages
 
-French (fluent), English (fluent), Portuguese (native), Spanish (basic), Russian (beginner).
+Portuguese (native), English (fluent), French (professional working), Spanish (basic), Russian (beginner).
 
 ## Training
 
