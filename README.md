@@ -4,7 +4,7 @@ IT professional since 1996. Lived and worked in 5 countries. Native Portuguese s
 
 ## Current work
 
-Full-Stack Software Engineer at SUN CODE .dev Solutions (self-employed, São Paulo, Brazil). I build websites and digital menus with QR codes for restaurants and small businesses in São Paulo, using Cloudflare Pages.
+Full-Stack Software Engineer at SUN CODE .dev Solutions (self-employed, São Paulo, Brazil). I build websites and digital menus with QR codes for restaurants and small businesses in São Paulo, using Cloudflare Pages. My work also covers commercial automation, CRM and ERP systems.
 
 ## Contact
 
