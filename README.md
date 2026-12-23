@@ -5,6 +5,13 @@ I turn fragile manual processes into reliable software that keeps records, prote
 
 **Top 5 skills:** Multi-AI Orchestration · Full-Stack Development · Java · Python · Model Context Protocol (MCP)
 
+## Results
+
+- **AI orchestration:** architected and delivered solo 24,500+ lines of code and 320,000+ words of technical documentation in 90 days, orchestrating Gemini, Claude and ChatGPT
+- **Delivery:** 13+ web apps and QR portals in production, including for small businesses; 15 public MIT-licensed repositories
+- **Serverless:** Cloudflare Pages/Workers and GitHub Actions, with no fixed hosting cost
+- **Privacy by design:** offline-capable PWAs in 7 languages (Actabref, Gapwiechter), strict Content Security Policy, no SQL server, no data sent to third parties
+
 ## Featured projects
 
 | Project | What it solves | Stack | Live demo |
