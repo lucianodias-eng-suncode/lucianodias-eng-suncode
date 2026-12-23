@@ -26,6 +26,6 @@ I turn fragile manual processes into reliable software that keeps records, prote
 
 ## Stack and contact
 
-Python · JavaScript · Java · Go · AWS · Cloudflare (Workers, Pages) · GitHub Actions
+Python · JavaScript · Java · Go · Oracle/SQL · AWS · Cloudflare (Workers, Pages) · GitHub Actions
 
 [Website](https://www.digitalprojects.dev) · [LinkedIn](https://www.linkedin.com/in/luciano-dias-suncode) · contact@digitalprojects.dev
