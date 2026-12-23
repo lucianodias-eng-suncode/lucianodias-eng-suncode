@@ -3,6 +3,8 @@
 I build multi-AI systems, web apps and business automation (commerce, CRM, ERP).
 I turn fragile manual processes into reliable software that keeps records, protects data and stays lean to run.
 
+**Top 5 skills:** Multi-AI Orchestration · Full-Stack Development · Java · Python · Model Context Protocol (MCP)
+
 ## Featured projects
 
 | Project | What it solves | Stack | Live demo |
@@ -17,6 +19,6 @@ I turn fragile manual processes into reliable software that keeps records, prote
 
 ## Stack and contact
 
-Python · JavaScript · Java · AWS · Cloudflare (Workers, Pages) · GitHub Actions
+Python · JavaScript · Java · Go · AWS · Cloudflare (Workers, Pages) · GitHub Actions
 
 [Website](https://www.digitalprojects.dev) · [LinkedIn](https://www.linkedin.com/in/luciano-dias-suncode) · contact@digitalprojects.dev
