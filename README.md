@@ -13,6 +13,24 @@ Full-Stack Software Engineer at SUN CODE .dev Solutions (self-employed, São Pau
 - LinkedIn: https://www.linkedin.com/in/luciano-dias-suncode
 - Portfolio: https://github.com/lucianodias-eng-suncode/suncode-portfolio
 
+## Experience
+
+| Period | Role | Organization | Location |
+|---|---|---|---|
+| Nov 2026 - Present | Full-Stack Software Engineer | SUN CODE .dev Solutions (self-employed) | São Paulo, Brazil |
+| Jan 2024 - Dec 2025 | AI & Data Engineer Consultant | Assigned to an International Francophone Consulting Group (NDA) | Montreal, Canada (hybrid) |
+| Feb 2023 - Dec 2023 | Cloud, ERP & Database Consultant | SUN CODE .dev Solutions / Independent Contractor | Lyon, France (remote) |
+| Feb 2020 - Dec 2022 | Full-Stack Software Engineer & Technical Consultant | B2B Contractor (NDA) | Boston, United States (remote) |
+| Jan 2019 - Dec 2019 | Associate Data Engineer and Due Diligence Consultant (under NDA) | Kroll Advisory SAS (Duff & Phelps division) | Paris, France (on-site) |
+| Jan 2018 - Dec 2018 | Software Engineer | Infinio Systems Inc. | Cambridge, United States (on-site) |
+| Feb 2017 - Jan 2018 | Full-Stack Software Consultant | Salesforce at Upwork | San Francisco, United States (remote) |
+| Jan 2016 - Dec 2016 | Full-Stack Software Developer | SUN CODE .dev Solutions, B2B Tech Client Pool | São Carlos, Brazil (hybrid) |
+| Jan 2015 - Dec 2015 | Full Stack Engineer | Zinopy Security Ltd. | Dublin, Ireland (on-site) |
+| Jan 2013 - Dec 2014 | Software Engineer, Mobile & Web Analytics | Localytics / DBA Charlestown Mobile, Inc. | Boston, United States (remote) |
+| Feb 2011 - Feb 2012 | Software Engineer | Bit9 at oDesk Corp. | Waltham, United States (on-site) |
+| Feb 2010 - Feb 2011 | Software Developer (Outsourced) | Intrepid Pursuits | Cambridge, United States (remote) |
+| May 2000 - Dec 2005 | IT Support & Systems Specialist | NerdWork | São Paulo, Brazil (on-site) |
+
 ## Multi-AI Orchestration and MCP
 
 I design and build systems that put several AI models to work under clear rules: access control, provider fallback and an auditable record of what ran. Fourteen public, tested repositories:
